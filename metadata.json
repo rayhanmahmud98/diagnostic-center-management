@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Diagnostic Center Management System",
+  "description": "Integrated diagnostic center management system with RBAC, patient registration, appointments, orders, billing, sample tracking, lab workflow, reporting, inventory, and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
